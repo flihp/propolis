@@ -849,9 +849,9 @@ checksum = "6d43a04d8753f35258c91f8ec639f792891f748a1edbd759cf1dcea3382ad83c"
 
 [[package]]
 name = "cfg-if"
-version = "1.0.0"
+version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "baf1de4339761588bc0619e3cbc0120ee582ebb74b53b4efbf79117bd2da40fd"
+checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "cfg_aliases"
@@ -1893,6 +1893,7 @@ dependencies = [
  "env_logger",
  "hex",
  "hubpack",
+ "libipcc",
  "log",
  "p384",
  "rats-corim",
@@ -4385,6 +4386,16 @@ dependencies = [
  "libc",
  "libz-sys",
  "pkg-config",
+]
+
+[[package]]
+name = "libipcc"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/ipcc-rs?rev=7cdf2ab9c8d9e9267a8b366aa780c6c26f9a5ecf#7cdf2ab9c8d9e9267a8b366aa780c6c26f9a5ecf"
+dependencies = [
+ "cfg-if",
+ "libc",
+ "thiserror 1.0.64",
 ]
 
 [[package]]
@@ -7271,9 +7282,11 @@ dependencies = [
  "cpuid_utils",
  "crucible-client-types 0.1.0 (git+https://github.com/oxidecomputer/crucible?rev=290e462c098dd0d809753b3263a19dc10ee1c8a2)",
  "ctrlc",
+ "dice-verifier",
  "erased-serde 0.4.5",
  "fatfs",
  "futures",
+ "iddqd 0.3.18",
  "libc",
  "oxide-tokio-rt",
  "pbind",
@@ -7281,6 +7294,7 @@ dependencies = [
  "propolis_types 0.0.0",
  "serde",
  "serde_json",
+ "sha2 0.10.9",
  "slog",
  "slog-async",
  "slog-bunyan",
@@ -7291,6 +7305,7 @@ dependencies = [
  "tokio",
  "toml 0.7.8",
  "uuid",
+ "vm-attest",
 ]
 
 [[package]]

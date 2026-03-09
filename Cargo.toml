@@ -97,7 +97,7 @@ crucible = { git = "https://github.com/oxidecomputer/crucible", rev = "290e462c0
 crucible-client-types = { git = "https://github.com/oxidecomputer/crucible", rev = "290e462c098dd0d809753b3263a19dc10ee1c8a2" }
 
 # Attestation
-dice-verifier = { git = "https://github.com/oxidecomputer/dice-util", rev = "d7472bfa91aee859c3fe0bdc1dbb1e320285228e", features = ["sled-agent"] }
+dice-verifier = { git = "https://github.com/oxidecomputer/dice-util", rev = "d7472bfa91aee859c3fe0bdc1dbb1e320285228e", default-features = false, features = ["sled-agent"] }
 vm-attest = { git = "https://github.com/oxidecomputer/vm-attest", rev = "deaf0203ecfa8cbe8c0c28c9bd16645d5d7be4e8", default-features = false }
 
 # External dependencies
@@ -116,7 +116,7 @@ bytes = "1.7.1"
 camino = "1.1.6"
 cargo_metadata = "0.18.1"
 cc = "1.0.73"
-cfg-if = "1.0.0"
+cfg-if = "1.0.4"
 chrono = "0.4.19"
 clap = "4.2"
 const_format = "0.2"
